@@ -1,7 +1,20 @@
-timestamp-converter
+# timestamp-converter
 
-convert unix timestamp to human-readable date
+Convert Unix timestamps to human-readable dates.
 
-usage: `python3 timestamp-converter.py 1609459200`
+## Usage
 
-no license
+```bash
+python3 timestamp-converter.py 1609459200
+```
+
+## Install
+
+```bash
+chmod +x timestamp-converter.py
+cp timestamp-converter.py /usr/local/bin/timestamp-converter
+```
+
+## License
+
+CC0
